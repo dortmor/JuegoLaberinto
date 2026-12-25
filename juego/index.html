@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Juego: Laberinto FPS</title>
+    <meta charset="utf-8">
+    <script type="text/javascript" src="../libs/jquery.js"></script>
+
+    <script type="importmap">
+          { "imports": { 
+              "three"       : "../libs/three.module.js",
+              "gui"         : "../libs/dat.gui.module.js",
+              "pointerlock" : "../libs/PointerLockControls.js",
+              "three-csg-ts": "https://unpkg.com/three-csg-ts@3.2.0/lib/esm/index.js"
+            } 
+          }
+    </script>
+
+    <script type="module" src="./Juego.js"></script>
+    <link rel="stylesheet" href="./estilo.css">
+</head>
+
+<body>
+    <div id="instrucciones">
+        Haz clic en la pantalla para jugar<br>
+        <span style="font-size:16px">(W, A, S, D para moverte, Ratón para mirar, Clic para recoger)</span>
+    </div>
+
+    <!--Añadimos una marca que actuara como marca de puntero-->
+    <div id="puntero">+</div>
+    <div id="marcador">Objetos: 0 / 4</div>
+    <div id="temporizador">Tiempo: 45s</div>
+
+    <!-- Borde visual del minimapa -->
+    <div id="minimapa-borde"></div>
+
+    <div id="WebGL-output"></div>
+
+    <!-- Pantalla final -->
+    <video id="pantalla-final" src="../sounds/final.mp4"
+        style="display: none; position: absolute; top: 0; left: 0; width: 100vw; height: 100vh; object-fit: cover; z-index: 9999;"></video>
+</body>
+
+</html>

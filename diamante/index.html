@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejemplo Básico: Diamante Multifacetado</title>
+    <meta charset="utf-8">
+    <script type="text/javascript" src="../libs/jquery.js"></script>
+
+    <script type="importmap">
+          { "imports": { "three":      "../libs/three.module.js" ,
+                         "gui":        "../libs/dat.gui.module.js" ,
+                         "trackball" : "../libs/TrackballControls.js"} }
+    </script>
+    <script>
+        window.addEventListener('error', function(e) {
+            document.body.innerHTML += '<div style="color:red; background:white; position:absolute; top:0; left:0; z-index:9999; padding: 20px;">' + e.message + '<br>' + e.filename + ':' + e.lineno + '<br><pre>' + e.error.stack + '</pre></div>';
+        });
+        window.addEventListener('unhandledrejection', function(e) {
+            document.body.innerHTML += '<div style="color:red; background:white; position:absolute; top:50px; left:0; z-index:9999; padding: 20px;">' + (e.reason && e.reason.stack ? e.reason.stack : e.reason) + '</div>';
+        });
+    </script>
+    <script type="module" src="./MyScene.js"></script>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background-color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div id="WebGL-output"></div>
+</body>
+</html>
